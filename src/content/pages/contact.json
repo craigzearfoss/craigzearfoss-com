@@ -1,0 +1,17 @@
+{
+  "label": "// get in touch",
+  "title": "Let's work together.",
+  "intro": "I'm always open to interesting side projects. If you have something in mind, send a message and I'll get back to you.",
+  "email": "craigzearfoss@gmail.com",
+  "github": "github.com/craigzearfoss",
+  "linkedin": "linkedin.com/in/craig-zearfoss",
+  "form": {
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@example.com",
+    "subjectPlaceholder": "What's this about?",
+    "messagePlaceholder": "Tell me about your project or opportunity...",
+    "submitLabel": "Send Message →",
+    "sendingLabel": "Sending…",
+    "successMessage": "Message sent. I'll be in touch."
+  }
+}

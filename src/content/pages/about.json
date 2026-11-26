@@ -1,0 +1,69 @@
+{
+  "hero": {
+    "eyebrow": "// about me",
+    "title": "Craig Zearfoss",
+    "subtitle": "Full-Stack Software Developer"
+  },
+  "bio": {
+    "intro": "I'm a full-stack developer with 20+ years of experience building web applications across startups, enterprise teams, and government contractors. I care deeply about clean code, thoughtful architecture, and shipping software that actually works.",
+    "background": "My path into software started at Penn State, where I earned degrees in both Computer Science and Mechanical Engineering — a combination that gave me a systems-thinking mindset I still rely on every day. Over the years I've worked across industries including cybersecurity, educational assessment, media, and manufacturing, which means I've had to adapt quickly and learn constantly.",
+    "approach": "I gravitate toward backend work — database design, API architecture, and the plumbing that makes applications reliable — but I'm equally comfortable in the frontend. I've spent years with PHP frameworks like Laravel and CodeIgniter, modern JavaScript with Vue.js and React, and cloud infrastructure on AWS."
+  },
+  "personal": {
+    "label": "// beyond the code",
+    "title": "Outside of Work",
+    "description": "When I'm not writing code I'm usually learning something new — whether that's a new framework, a cloud certification, or a completely unrelated subject. I'm a lifelong learner and that curiosity is what keeps me energized in this field.",
+    "interests": [
+      {
+        "id": "int-1",
+        "icon": "BookOpen",
+        "label": "Continuous Learning",
+        "detail": "Always working through a course or certification"
+      },
+      {
+        "id": "int-2",
+        "icon": "Cloud",
+        "label": "Cloud & DevOps",
+        "detail": "AWS, Docker, CI/CD pipelines"
+      },
+      {
+        "id": "int-3",
+        "icon": "Code2",
+        "label": "Open Source",
+        "detail": "Contributing to and learning from the community"
+      },
+      {
+        "id": "int-4",
+        "icon": "Cpu",
+        "label": "Systems Thinking",
+        "detail": "Engineering background meets software design"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "fact-1",
+      "value": "20+",
+      "label": "Years of Experience"
+    },
+    {
+      "id": "fact-2",
+      "value": "10+",
+      "label": "Industries Served"
+    },
+    {
+      "id": "fact-3",
+      "value": "2",
+      "label": "Penn State Degrees"
+    },
+    {
+      "id": "fact-4",
+      "value": "∞",
+      "label": "Courses Completed"
+    }
+  ],
+  "cta": {
+    "resumeLabel": "View Resume",
+    "contactLabel": "Get in Touch"
+  }
+}

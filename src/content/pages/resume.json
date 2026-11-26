@@ -1,0 +1,172 @@
+{
+  "header": {
+    "name": "Craig Zearfoss",
+    "title": "Full-Stack Software Developer",
+    "location": "York, PA",
+    "email": "craigzearfoss@gmail.com",
+    "github": "github.com/craigzearfoss",
+    "linkedin": "linkedin.com/in/craigzearfoss",
+    "resumeUrl": "https://www.dropbox.com/scl/fi/vx4wo62e9conwn0y60msv/craigzearfoss-full-stack-developer-resume.pdf?rlkey=luowbarnv3yaqw891vtlum14n&st=8tyg9ooy&dl=0"
+  },
+  "summary": {
+    "label": "// summary",
+    "title": "Professional Summary",
+    "body": "Full Stack Developer with 20+ years of experience in backend development, excelling in crafting scalable, user-friendly web applications. Expertise in PHP frameworks (Laravel, CodeIgniter), modern JavaScript (Vue.js), and AWS infrastructure, with a track record of modernizing legacy applications and improving system performance. Skilled in modular design and collaborative development, driving impactful solutions in diverse industries."
+  },
+  "experience": {
+    "label": "// work history",
+    "title": "Work Experience",
+    "items": [
+      {
+        "id": "exp-1",
+        "company": "Volanno",
+        "role": "Senior Programmer / Analyst II",
+        "period": "September 2061 – Present",
+        "location": "Washington, DC (Remote)",
+        "bullets": [
+          { "id": "b-1-1", "text": "Part of a team maintaining and enhancing an application for tracking air traffic controller training for the FAA." }
+        ]
+      },
+      {
+        "id": "exp-2",
+        "company": "sel-employed",
+        "role": "Senior Software Designer and Developer",
+        "period": "January 2026 – September 2026",
+        "location": "York, PA",
+        "bullets": [
+          { "id": "b-2-1", "text": "Designed, created, and deployed a multi-user career management site at https://demo.zearfoss.com." },
+          { "id": "b-2-2", "text": "Implemented an administrative area with built-in permissions and advanced search features." },
+          { "id": "b-2-3", "text": "Made the site fully customizable to allow users to control what information is publicly displayed." },
+          { "id": "b-2-4", "text": "Optimized database queries to reduce load times and improve site performance." },
+          { "id": "b-2-5", "text": "The code repository is at https://github.com/craigzearfoss/portfolio." }
+        ]
+      },
+      {
+        "id": "exp-3",
+        "company": "Idaho National Laboratory",
+        "role": "Senior Software Developer",
+        "period": "May 2021 – December 2025",
+        "location": "Idaho Falls, ID (Remote)",
+        "bullets": [
+          { "id": "b-3-1", "text": "Modernized and added new features to a ticketing system for monitoring cyber threats." },
+          { "id": "b-3-2", "text": "Upgraded and enhanced legacy system to use modern CodeIgniter 4 and Vue.js frameworks." },
+          { "id": "b-3-3", "text": "Led the implementation of an RBAC system, enhancing security protocols and user management." },
+          { "id": "b-3-4", "text": "Designed and created a custom ticket authoring interface using Vue.js." },
+          { "id": "b-3-5", "text": "Upgraded website to PHP 8.4 and MySQL 8.2." }
+        ]
+      },
+      {
+        "id": "exp-4",
+        "company": "3M",
+        "role": "Senior Software Engineer",
+        "period": "July 2019 – May 2021",
+        "location": "Maplewood, MN",
+        "bullets": [
+          { "id": "b-4-1", "text": "Used a rules-based engine to validate 3M product data in an Elasticsearch database." },
+          { "id": "b-4-2", "text": "Created custom Elasticsearch queries to ensure the accuracy of retailer listings of 3M products." }
+        ]
+      },
+      {
+        "id": "exp-5",
+        "company": "Questar Assessment Inc.",
+        "role": "Senior Software Engineer",
+        "period": "September 2016 – July 2019",
+        "location": "Idaho Falls, ID (Remote)",
+        "bullets": [
+          { "id": "b-5-1", "text": "Modernized and added new features to authoring and delivery system for state-wide student assessments." },
+          { "id": "b-5-2", "text": "Automated PDF booklet creation from online state-wide interactive student exams." },
+          { "id": "b-5-3", "text": "Implemented a custom queuing system to control the PDF booklet system process." },
+          { "id": "b-5-4", "text": "Created a booklet previewer to allow graphic designers to make modifications to individual test items." },
+          { "id": "b-5-5", "text": "Developed interactive test items to enhance user engagement and improve assessment accuracy." }
+        ]
+      },
+      {
+        "id": "exp-6",
+        "company": "Junta LLC",
+        "role": "Senior Web Developer",
+        "period": "February 2009 – September 2016",
+        "location": "Miami Beach, FL",
+        "bullets": [
+          { "id": "b-6-1", "text": "Created and maintained high-traffic multimedia member websites and public tours." },
+          { "id": "b-6-2", "text": "Performed SEO optimization, A/B testing, traffic analysis, and billing audits." },
+          { "id": "b-6-3", "text": "Enhanced content management efficiency by developing robust administrative applications." },
+          { "id": "b-6-4", "text": "Worked with billing to implement payment APIs, affiliate tracking, and product tours." }
+        ]
+      },
+      {
+        "id": "exp-7",
+        "company": "Presens Technologies Ltd.",
+        "role": "PHP Web Developer",
+        "period": "November 2006 – January 2009",
+        "location": "Winston-Salem, NC",
+        "bullets": [
+          { "id": "b-7-1", "text": "Designed and implemented web-based leadership assessments for multiple clients." },
+          { "id": "b-7-2", "text": "Created online assessments and performed complex statistical analysis of result data." },
+          { "id": "b-7-3", "text": "Generated PDF reports with graphic data analysis for individual participants." }
+        ]
+      },
+      {
+        "id": "exp-8",
+        "company": "Offutt Systems, Inc.",
+        "role": "PHP Developer",
+        "period": "April 2006 – November 2006",
+        "location": "Greensboro, NC",
+        "bullets": [
+          { "id": "b-8-1", "text": "Converted a Linux-based real estate application to Windows for remote use by real estate agents." }
+        ]
+      },
+      {
+        "id": "exp-9",
+        "company": "IBM Desktop Systems/Lenovo",
+        "role": "Software Programmer/Analyst",
+        "period": "August 1995 – February 2006",
+        "location": "Durham, NC",
+        "bullets": [
+          { "id": "b-9-1", "text": "Responsible for the release of OEM software for all IBM/Lenovo personal computers and laptops." },
+          { "id": "b-9-2", "text": "Implemented the build process for creating product recovery CDs for all Lenovo PCs and laptops." },
+          { "id": "b-9-3", "text": "Designed and created an in-house website for managing software applications." },
+          { "id": "b-9-4", "text": "Performed software testing, hardware upgrades, and PC maintenance." }
+        ]
+      }
+    ]
+  },
+  "education": {
+    "label": "// education",
+    "title": "Education",
+    "items": [
+      {
+        "id": "edu-1",
+        "institution": "Penn State University",
+        "degree": "Bachelor of Science in Computer Science",
+        "period": "1989 – 1992",
+        "location": "University Park, PA"
+      },
+      {
+        "id": "edu-2",
+        "institution": "Penn State University",
+        "degree": "Bachelor of Science in Mechanical Engineering",
+        "period": "1982 – 1988",
+        "location": "University Park, PA"
+      }
+    ]
+  },
+  "certifications": {
+    "label": "// certifications",
+    "title": "Certifications",
+    "items": [
+      { "id": "cert-1", "name": "Google Cybersecurity", "issuer": "Coursera, Credential ID HGL8U7MSRWFL", "year": "July 2023" },
+      { "id": "cert-2", "name": "AWS Certified Cloud Practitioner (CLF)", "issuer": "Amazon Web Services (AWS), Credential ID 6SXRN75KJMF11SK4", "year": "May 2019 · Expired May 2022" }
+    ]
+  },
+  "skills": {
+    "label": "// skills",
+    "title": "Skills",
+    "categories": [
+      { "id": "sk-1", "name": "Languages", "items": ["PHP", "JavaScript", "TypeScript", "Python", "JSON", "SQL", "HTML5", "CSS3", "XML", "RDF", "DOS"] },
+      { "id": "sk-2", "name": "Frameworks & Libraries", "items": ["Laravel", "CodeIgniter", "CakePHP", "Phalcon", "Vue.js", "React", "jQuery", "Bootstrap", "Bulma"] },
+      { "id": "sk-3", "name": "Tools & Platforms", "items": ["Git", "Docker", "REST APIs", "CI/CD", "Composer", "JIRA/Confluence", "POwerShell"] },
+      { "id": "sk-4", "name": "Cloud & Databases", "items": ["AWS", "PostgreSQL", "MySQL", "MariaDB", "MongoDB", "Redis"] },
+      { "id": "sk-5", "name": "Operating Systems & Servers", "items": ["Linux (Ubuntu)", "Apache2", "LEMP", "LAMP"] }
+    ]
+  }
+}

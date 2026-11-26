@@ -1,0 +1,112 @@
+{
+  "hero": {
+    "availability": "// Available for new opportunities",
+    "tagline": "> full-stack developer",
+    "description": "I build fast, reliable, and scalable web applications from database to UI. Years of shipping production code across startups and enterprise teams.",
+    "ctaPrimary": "View Projects",
+    "ctaSecondary": "Download Resume"
+  },
+  "skills": {
+    "label": "// expertise",
+    "title": "Tech Stack",
+    "categories": [
+      {
+        "id": "cat-1",
+        "name": "Languages",
+        "items": [
+          "TypeScript",
+          "JavaScript",
+          "Python",
+          "PHP",
+          "SQL",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "id": "cat-2",
+        "name": "Frameworks",
+        "items": [
+          "React",
+          "Node.js",
+          "Express",
+          "Next.js",
+          "Laravel",
+          "Vue.js"
+        ]
+      },
+      {
+        "id": "cat-3",
+        "name": "Tools",
+        "items": [
+          "Git",
+          "Docker",
+          "Webpack",
+          "Vite",
+          "Jest",
+          "REST APIs",
+          "GraphQL"
+        ]
+      },
+      {
+        "id": "cat-4",
+        "name": "Cloud",
+        "items": [
+          "AWS",
+          "GCP",
+          "Vercel",
+          "Linux",
+          "CI/CD",
+          "PostgreSQL",
+          "MySQL"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "label": "// selected work",
+    "title": "Featured Projects",
+    "viewAll": "View all projects",
+    "items": [
+      {
+        "id": "proj-1",
+        "title": "E-Commerce Platform",
+        "description": "Full-stack marketplace with real-time inventory, Stripe payments, and an admin dashboard. Built to handle thousands of concurrent users.",
+        "tags": [
+          "React",
+          "Node.js",
+          "PostgreSQL",
+          "Stripe"
+        ]
+      },
+      {
+        "id": "proj-2",
+        "title": "API Gateway Service",
+        "description": "High-throughput REST/GraphQL gateway with rate limiting, auth middleware, and request logging. Reduced latency by 40% over the previous solution.",
+        "tags": [
+          "TypeScript",
+          "Express",
+          "Redis",
+          "Docker"
+        ]
+      },
+      {
+        "id": "proj-3",
+        "title": "Analytics Dashboard",
+        "description": "Real-time data visualization platform pulling from multiple sources. Custom charting library, role-based access, and CSV export.",
+        "tags": [
+          "React",
+          "Python",
+          "AWS",
+          "D3.js"
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "label": "// let's build something",
+    "title": "Open to new work.",
+    "description": "Whether it's a greenfield project or a team that needs a senior engineer — I'm interested.",
+    "button": "Get in touch →"
+  }
+}
