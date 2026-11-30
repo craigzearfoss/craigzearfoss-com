@@ -2,7 +2,7 @@ import { Helmet } from '@dr.pogodin/react-helmet';
 import { learning } from 'virtual:content';
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { ChevronLeft, ChevronRight, Search, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Search, X, ExternalLink, Award } from 'lucide-react';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -12,6 +12,8 @@ interface Course {
   academy: string | null;
   instructor: string | null;
   completed: string | null;
+  certificate_url: string | null;
+  hours: number | null;
 }
 
 interface Pagination {
@@ -230,10 +232,132 @@ function DateField({ id, label, value, onChange }: DateFieldProps) {
   );
 }
 
+
+// ─── Course Detail Overlay ────────────────────────────────────────────────────
+
+interface CourseDetailOverlayProps {
+  course: Course;
+  onClose: () => void;
+}
+
+function CourseDetailOverlay({ course, onClose }: CourseDetailOverlayProps) {
+  // Close on backdrop click
+  const handleBackdrop = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (e.target === e.currentTarget) onClose();
+  };
+
+  // Close on Escape
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
+    document.addEventListener('keydown', handler);
+    return () => document.removeEventListener('keydown', handler);
+  }, [onClose]);
+
+  const isImage = (url: string) => /\.(png|jpe?g|gif|webp|svg)$/i.test(url);
+
+  return (
+    <AnimatePresence>
+      <motion.div
+        className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        onClick={handleBackdrop}
+      >
+        <motion.div
+          className="relative w-full max-w-lg rounded-xl border border-border bg-card shadow-2xl overflow-hidden"
+          initial={{ opacity: 0, scale: 0.95, y: 16 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          exit={{ opacity: 0, scale: 0.95, y: 16 }}
+          transition={{ duration: 0.2, ease: 'easeOut' as const }}
+        >
+          {/* Header */}
+          <div className="flex items-start justify-between gap-4 px-6 py-5 border-b border-border bg-secondary/40">
+            <div className="flex items-center gap-3 min-w-0">
+              <Award size={18} className="text-primary shrink-0" />
+              <h2 className="text-base font-semibold text-foreground leading-snug truncate">
+                {course.name ?? '—'}
+              </h2>
+            </div>
+            <button
+              onClick={onClose}
+              className="shrink-0 p-1 rounded text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors"
+              aria-label="Close details"
+            >
+              <X size={16} />
+            </button>
+          </div>
+
+          {/* Body */}
+          <div className="px-6 py-5 space-y-4">
+            {/* Fields grid */}
+            <dl className="grid grid-cols-2 gap-x-6 gap-y-4">
+              <div>
+                <dt className="font-mono text-xs text-muted-foreground uppercase tracking-wider mb-1">Academy</dt>
+                <dd className="text-sm text-primary font-mono">{course.academy ?? '—'}</dd>
+              </div>
+              <div>
+                <dt className="font-mono text-xs text-muted-foreground uppercase tracking-wider mb-1">Instructor</dt>
+                <dd className="text-sm text-foreground">{course.instructor ?? '—'}</dd>
+              </div>
+              <div>
+                <dt className="font-mono text-xs text-muted-foreground uppercase tracking-wider mb-1">Completed</dt>
+                <dd className="text-sm text-foreground font-mono">{formatDate(course.completed)}</dd>
+              </div>
+              <div>
+                <dt className="font-mono text-xs text-muted-foreground uppercase tracking-wider mb-1">Hours</dt>
+                <dd className="text-sm text-foreground font-mono">
+                  {course.hours != null ? course.hours.toString() : '—'}
+                </dd>
+              </div>
+            </dl>
+
+            {/* Certificate preview */}
+            {course.certificate_url && (
+              <div className="pt-2 border-t border-border">
+                <p className="font-mono text-xs text-muted-foreground uppercase tracking-wider mb-3">Certificate</p>
+                {isImage(course.certificate_url) ? (
+                  <a
+                    href={course.certificate_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group block relative rounded-lg overflow-hidden border border-border hover:border-primary/60 transition-colors"
+                    aria-label="Open certificate in new tab"
+                  >
+                    <img
+                      src={course.certificate_url}
+                      alt="Certificate"
+                      className="w-full max-h-48 object-contain bg-secondary/40"
+                    />
+                    <div className="absolute inset-0 flex items-center justify-center bg-black/0 group-hover:bg-black/40 transition-colors pointer-events-none">
+                      <ExternalLink size={20} className="text-white opacity-0 group-hover:opacity-100 transition-opacity" />
+                    </div>
+                  </a>
+                ) : (
+                  <a
+                    href={course.certificate_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-primary/40 bg-primary/10 text-primary text-sm font-medium hover:bg-primary/20 hover:border-primary/70 transition-colors"
+                  >
+                    <ExternalLink size={14} />
+                    View Certificate
+                  </a>
+                )}
+              </div>
+            )}
+          </div>
+        </motion.div>
+      </motion.div>
+    </AnimatePresence>
+  );
+}
+
 // ─── Main page ────────────────────────────────────────────────────────────────
 
 export default function LearningPage() {
   const [courses, setCourses] = useState<Course[]>([]);
+  const [selectedCourse, setSelectedCourse] = useState<Course | null>(null);
   const [pagination, setPagination] = useState<Pagination>({ page: 1, limit: 10, total: 0, totalPages: 1 });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -468,7 +592,16 @@ export default function LearningPage() {
                       i % 2 === 0 ? '' : 'bg-secondary/20',
                     ].join(' ')}
                   >
-                    <td className="px-5 py-3.5 text-foreground font-medium leading-snug">{course.name ?? '—'}</td>
+                    <td className="px-5 py-3.5 text-foreground font-medium leading-snug">
+                      <button
+                        type="button"
+                        title="View details"
+                        onClick={() => setSelectedCourse(course)}
+                        className="text-left hover:text-primary hover:underline underline-offset-2 transition-colors cursor-pointer"
+                      >
+                        {course.name ?? '—'}
+                      </button>
+                    </td>
                     <td className="px-5 py-3.5 text-primary font-mono text-xs">{course.academy ?? '—'}</td>
                     <td className="px-5 py-3.5 text-muted-foreground hidden md:table-cell">{course.instructor ?? '—'}</td>
                     <td className="px-5 py-3.5 text-muted-foreground font-mono text-xs hidden sm:table-cell whitespace-nowrap">
@@ -534,6 +667,11 @@ export default function LearningPage() {
         </motion.div>
 
       </main>
+
+      {/* Course detail overlay */}
+      {selectedCourse && (
+        <CourseDetailOverlay course={selectedCourse} onClose={() => setSelectedCourse(null)} />
+      )}
     </>
   );
 }
