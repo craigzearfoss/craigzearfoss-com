@@ -18,7 +18,7 @@
  */
 export {};
 
-import { mysqlTable, int, varchar, date } from 'drizzle-orm/mysql-core';
+import { mysqlTable, int, varchar, date, float } from 'drizzle-orm/mysql-core';
 
 export const courses = mysqlTable('courses', {
   id: int('id', { unsigned: true }).primaryKey().autoincrement(),
@@ -26,5 +26,7 @@ export const courses = mysqlTable('courses', {
   academy: varchar('academy', { length: 255 }),
   instructor: varchar('instructor', { length: 255 }),
   completed: date('completed'),
+  certificate_url: varchar('certificate_url', { length: 2048 }),
+  hours: float('hours'),
 });
 
